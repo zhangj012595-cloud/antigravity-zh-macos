@@ -1,0 +1,25 @@
+Antigravity 简体中文
+
+适用于 macOS 上的 Google Antigravity 独立桌面版。已在 Apple Silicon Mac 上验证 Antigravity 2.39.0 的本地窗口和设置页。本工具使用本机 Node.js 22 或以上版本。
+
+启动
+1. 先在 Antigravity 保存工作，按 ⌘Q 关闭官方客户端。
+2. 保持此文件夹完整，双击「启动简体中文.command」。
+3. 在窗口右上角点击「中」或「EN」即可切换，当前页面和会话会保留，启动器会记住上次选择。
+4. 使用期间保留启动终端。结束使用时，可直接在 Antigravity 内按 ⌘Q。
+
+补译
+打开「界面词表.json」，添加形如 "界面上的英文原文": "中文译文" 的条目。
+相邻两条之间用英文逗号，最后一条结尾省略逗号。保留原文的大小写及标点。
+只在特定页面使用的译法可以加前缀，例如 "settings:Prevent sleep": "阻止系统休眠"。模型选择器、自动化和插件使用 model:、automation: 和 plugins:。
+保存后，正在运行的中文窗口会自动读取新词表。词表有格式错误时会保留上一版翻译。
+日常协作时，记下漏译所在页面、英文原文和想要的译法，便于核对同一词语的不同用法。
+
+范围
+启动器为 Google 原版应用打开仅限本机的临时调试接口。译文在本地应用界面渲染时加载，保留原安装包及签名。
+词表覆盖本地主窗口的首页、会话控件、自动化、插件市场及设置。macOS 原生菜单、SSH 远程窗口、对话正文、代码、终端和文件树不在翻译范围内。
+
+词条参考
+界面译法优先沿用 Antigravity-Hans，个别 2.39.0 文案参考 antigravity-chinese 的对应版本。
+https://github.com/yuexps/Antigravity-Hans/tree/c02e68bf78da3ea355896a53974f7c61dbcb7cf5/resources/src/dict
+https://github.com/yiheng8023/antigravity-chinese/tree/v3.3.71/dict/src/ctx
